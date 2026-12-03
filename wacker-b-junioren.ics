@@ -269,23 +269,24 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:610224017@flb.de
-DTSTAMP:20261022T150020Z
-LAST-MODIFIED:20261022T150020Z
-DTSTART;TZID=Europe/Berlin:20261205T101500
-DTEND;TZID=Europe/Berlin:20261205T133500
-SEQUENCE:1
+DTSTAMP:20261203T160030Z
+LAST-MODIFIED:20261203T160030Z
+DTSTART;TZID=Europe/Berlin:20261205T084500
+DTEND;TZID=Europe/Berlin:20261205T120500
+SEQUENCE:3
 SUMMARY:B-Junioren: FV Preussen Eberswalde – SV Wacker 09 Cottbus-Ströbi
  tz
-LOCATION:Westend-Stadion\, KR\, Heegermühler Str. 69a\, 16225 Eberswalde
+LOCATION:Master of Colors - Arena\, Fritz-Lesch-Stadion\, Am Stadion 1\, 16
+ 225 Eberswalde
 DESCRIPTION:FV Preussen Eberswalde – SV Wacker 09 Cottbus-Ströbitz\nWett
  bewerb: B-Junioren · Landesliga · BBL Platzierungsrunde\nAnsetzung: 5. S
- pieltag · Auswärtsspiel\nSpielkennung: 610224017\nSpielort: Westend-Stad
- ion\, KR\, Heegermühler Str. 69a\, 16225 Eberswalde\nDatum: Samstag\, 05.
- 12.2026\nAnstoß: 11:30 Uhr\nAnreise: 10:15 Uhr\nEnde: 13:35 Uhr\nPlatzart
- : Kunstrasenplatz\nAufstellung: alle Spieler\nAnfahrt: https://www.google.
- com/maps/search/?api=1&query=Heegerm%C3%BChler+Str.+69a%2C+16225+Eberswald
- e\nGegnerblatt: https://cdn.jsdelivr.net/gh/XN-ds582/wacker-spielplan/blae
- tter/2026-12-05_B1_FV-Preussen-Eberswalde.pdf
+ pieltag · Auswärtsspiel\nSpielkennung: 610224017\nSpielort: Master of Co
+ lors - Arena\, Fritz-Lesch-Stadion\, Am Stadion 1\, 16225 Eberswalde\nDatu
+ m: Samstag\, 05.12.2026\nAnstoß: 10:00 Uhr\nAnreise: 08:45 Uhr\nEnde: 12:
+ 05 Uhr\nPlatzart: Kunstrasenplatz\nAufstellung: alle Spieler\nAnfahrt: htt
+ ps://www.google.com/maps/search/?api=1&query=Am+Stadion+1%2C+16225+Eberswa
+ lde\nGegnerblatt: https://cdn.jsdelivr.net/gh/XN-ds582/wacker-spielplan/bl
+ aetter/2026-12-05_B1_FV-Preussen-Eberswalde.pdf
 CATEGORIES:B-Junioren
 TRANSP:OPAQUE
 STATUS:CONFIRMED
