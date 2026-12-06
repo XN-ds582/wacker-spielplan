@@ -248,17 +248,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:610224015@flb.de
-DTSTAMP:20261125T160031Z
-LAST-MODIFIED:20261125T160031Z
-DTSTART;TZID=Europe/Berlin:20261129T094500
-DTEND;TZID=Europe/Berlin:20261129T130500
-SEQUENCE:3
+DTSTAMP:20261206T160030Z
+LAST-MODIFIED:20261206T160030Z
+DTSTART;TZID=Europe/Berlin:20270228T094500
+DTEND;TZID=Europe/Berlin:20270228T130500
+SEQUENCE:4
 SUMMARY:B-Junioren: SG Bornim – SV Wacker 09 Cottbus-Ströbitz
 LOCATION:Stephan-Albrecht-Platz\, Golmer Chaussee 12\, 14469 Potsdam
 DESCRIPTION:SG Bornim – SV Wacker 09 Cottbus-Ströbitz\nWettbewerb: B-Jun
  ioren · Landesliga · BBL Platzierungsrunde\nAnsetzung: 4. Spieltag · Au
  swärtsspiel\nSpielkennung: 610224015\nSpielort: Stephan-Albrecht-Platz\, 
- Golmer Chaussee 12\, 14469 Potsdam\nDatum: Sonntag\, 29.11.2026\nAnstoß: 
+ Golmer Chaussee 12\, 14469 Potsdam\nDatum: Sonntag\, 28.02.2027\nAnstoß: 
  11:00 Uhr\nAnreise: 09:45 Uhr\nEnde: 13:05 Uhr\nPlatzart: Kunstrasenplatz\
  nAufstellung: alle Spieler\nAnfahrt: https://www.google.com/maps/search/?a
  pi=1&query=Golmer+Chaussee+12%2C+14469+Potsdam\nGegnerblatt: noch nicht er
@@ -285,14 +285,10 @@ DESCRIPTION:FV Preussen Eberswalde – SV Wacker 09 Cottbus-Ströbitz\nWett
  m: Samstag\, 05.12.2026\nAnstoß: 10:00 Uhr\nAnreise: 08:45 Uhr\nEnde: 12:
  05 Uhr\nPlatzart: Kunstrasenplatz\nAufstellung: alle Spieler\nAnfahrt: htt
  ps://www.google.com/maps/search/?api=1&query=Am+Stadion+1%2C+16225+Eberswa
- lde\nGegnerblatt: https://cdn.jsdelivr.net/gh/XN-ds582/wacker-spielplan/bl
- aetter/2026-12-05_B1_FV-Preussen-Eberswalde.pdf
+ lde\nGegnerblatt: noch nicht erstellt
 CATEGORIES:B-Junioren
 TRANSP:OPAQUE
 STATUS:CONFIRMED
-ATTACH;FMTTYPE=application/pdf;FILENAME=2026-12-05_B1_FV-Preussen-Eberswald
- e.pdf:https://cdn.jsdelivr.net/gh/XN-ds582/wacker-spielplan/blaetter/2026-
- 12-05_B1_FV-Preussen-Eberswalde.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:610224022@flb.de
@@ -567,10 +563,14 @@ DESCRIPTION:SV Wacker 09 Cottbus-Ströbitz – SV Babelsberg 03 I\nWettbewe
  Cottbus\nDatum: Samstag\, 12.12.2026\nAnstoß: 11:00 Uhr\nAnreise: 09:45 U
  hr\nEnde: 13:05 Uhr\nPlatzart: Kunstrasenplatz\nAufstellung: alle Spieler\
  nAnfahrt: https://www.google.com/maps/search/?api=1&query=Zahsower+Str.+12
- %2C+03046+Cottbus\nGegnerblatt: noch nicht erstellt
+ %2C+03046+Cottbus\nGegnerblatt: https://cdn.jsdelivr.net/gh/XN-ds582/wacke
+ r-spielplan/blaetter/2026-12-12_B1_SV-Babelsberg-03-I.pdf
 CATEGORIES:B-Junioren
 TRANSP:OPAQUE
 STATUS:CONFIRMED
+ATTACH;FMTTYPE=application/pdf;FILENAME=2026-12-12_B1_SV-Babelsberg-03-I.pd
+ f:https://cdn.jsdelivr.net/gh/XN-ds582/wacker-spielplan/blaetter/2026-12-1
+ 2_B1_SV-Babelsberg-03-I.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:810003065@flb.de
