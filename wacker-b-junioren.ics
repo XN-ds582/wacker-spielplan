@@ -550,27 +550,27 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:710074012@flb.de
-DTSTAMP:20261118T160030Z
-LAST-MODIFIED:20261118T160030Z
-DTSTART;TZID=Europe/Berlin:20261212T094500
-DTEND;TZID=Europe/Berlin:20261212T130500
-SEQUENCE:2
+DTSTAMP:20261211T160030Z
+LAST-MODIFIED:20261211T160030Z
+DTSTART;TZID=Europe/Berlin:20270221T104500
+DTEND;TZID=Europe/Berlin:20270221T140500
+SEQUENCE:3
 SUMMARY:B-Junioren: SV Wacker 09 Cottbus-Ströbitz – SV Babelsberg 03 I
 LOCATION:Kunstrasenplatz Auf Wacker\, Zahsower Str. 12\, 03046 Cottbus
 DESCRIPTION:SV Wacker 09 Cottbus-Ströbitz – SV Babelsberg 03 I\nWettbewe
  rb: B-Junioren · Brandenburg-Pokal\nAnsetzung: Heimspiel\nSpielkennung: 7
  10074012\nSpielort: Kunstrasenplatz Auf Wacker\, Zahsower Str. 12\, 03046 
- Cottbus\nDatum: Samstag\, 12.12.2026\nAnstoß: 11:00 Uhr\nAnreise: 09:45 U
- hr\nEnde: 13:05 Uhr\nPlatzart: Kunstrasenplatz\nAufstellung: alle Spieler\
+ Cottbus\nDatum: Sonntag\, 21.02.2027\nAnstoß: 12:00 Uhr\nAnreise: 10:45 U
+ hr\nEnde: 14:05 Uhr\nPlatzart: Kunstrasenplatz\nAufstellung: alle Spieler\
  nAnfahrt: https://www.google.com/maps/search/?api=1&query=Zahsower+Str.+12
  %2C+03046+Cottbus\nGegnerblatt: https://cdn.jsdelivr.net/gh/XN-ds582/wacke
- r-spielplan/blaetter/2026-12-12_B1_SV-Babelsberg-03-I.pdf
+ r-spielplan/blaetter/2027-02-21_B1_SV-Babelsberg-03-I.pdf
 CATEGORIES:B-Junioren
 TRANSP:OPAQUE
 STATUS:CONFIRMED
-ATTACH;FMTTYPE=application/pdf;FILENAME=2026-12-12_B1_SV-Babelsberg-03-I.pd
- f:https://cdn.jsdelivr.net/gh/XN-ds582/wacker-spielplan/blaetter/2026-12-1
- 2_B1_SV-Babelsberg-03-I.pdf
+ATTACH;FMTTYPE=application/pdf;FILENAME=2027-02-21_B1_SV-Babelsberg-03-I.pd
+ f:https://cdn.jsdelivr.net/gh/XN-ds582/wacker-spielplan/blaetter/2027-02-2
+ 1_B1_SV-Babelsberg-03-I.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:810003065@flb.de
